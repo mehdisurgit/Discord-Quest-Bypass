@@ -1,3 +1,7 @@
+> [!CAUTION]
+> # ⚠️ ATTENTION
+> **This script is not official and may violate Discord’s Terms of Service. Use at your own risk.**
+
 # <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="25px"> Discord Quest Bypass Script
 
 <p align="center">
