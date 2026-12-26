@@ -1,3 +1,8 @@
+/*
+  This script is not official and may violate Discord’s
+  Terms of Service. Use at your own risk.
+*/
+
 delete window.$;
 let wpRequire = webpackChunkdiscord_app.push([[Symbol()], {}, r => r]);
 webpackChunkdiscord_app.pop();
